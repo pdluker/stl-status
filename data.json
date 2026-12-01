@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-30",
-    "version": "3.183"
+    "lastUpdated": "2026-12-01",
+    "version": "3.184"
   },
   "stats": {
     "totalSites": 30,
@@ -796,7 +796,7 @@
       "USGS HANS"
     ],
     "workers": {
-      "generatedAt": "2026-11-30T11:56:05.870Z",
+      "generatedAt": "2026-12-01T11:56:47.097Z",
       "source": "cloudflare-api",
       "scripts": {
         "ai-daily": {
@@ -1308,17 +1308,17 @@
       }
     },
     "elevenlabs": {
-      "fetchedAt": "2026-11-30T11:55:54.856Z",
+      "fetchedAt": "2026-12-01T11:56:05.048Z",
       "tier": "creator",
       "limit": 263972,
-      "used": 12022,
-      "remaining": 251950,
+      "used": 14332,
+      "remaining": 249640,
       "resetAt": "2026-12-22T00:15:38.000Z",
-      "daysLeft": 21.5,
-      "burnPerDay": 1134,
-      "burnBasis": "last 5 days",
-      "projectedAtReset": 227558,
-      "projectedMonthly": 34014,
+      "daysLeft": 20.5,
+      "burnPerDay": 1330,
+      "burnBasis": "last 6 days",
+      "projectedAtReset": 222360,
+      "projectedMonthly": 39895,
       "runOutAt": null,
       "history": [
         {
@@ -1352,26 +1352,38 @@
         {
           "date": "2026-11-30",
           "used": 12022
+        },
+        {
+          "date": "2026-12-01",
+          "used": 14332
         }
       ]
     }
   },
   "verification": {
-    "ranAt": "2026-11-30T11:56:05.870Z",
-    "findingsCount": 3,
+    "ranAt": "2026-12-01T11:56:47.097Z",
+    "findingsCount": 4,
     "findings": [
       {
-        "type": "stickers_no_art",
-        "severity": "info",
-        "job": "stickers:daily",
-        "message": "stickers.stluker.com 2026-11-30 published without AI art (every image model failed that day)."
+        "type": "heartbeat_degraded",
+        "severity": "warning",
+        "job": "stl-dispatcher:earth-ingest",
+        "lastSuccess": "2026-12-01T11:15:45.272Z",
+        "message": "stl-dispatcher:earth-ingest ran but output was degraded: EONET fetch failed (degrading to empty): EONET returned 429."
+      },
+      {
+        "type": "heartbeat_stale",
+        "severity": "critical",
+        "job": "podcast:feed",
+        "lastSuccess": "2026-11-01T09:00:03.000Z",
+        "message": "podcast:feed has nothing for its 2026-12-01 09:00 UTC slot (latest: 2026-11-01 09:00 UTC)."
       },
       {
         "type": "heartbeat_degraded",
         "severity": "warning",
         "job": "civicsignal:brief",
-        "lastSuccess": "2026-11-30T11:01:49.978Z",
-        "message": "civicsignal:brief ran but was unhealthy: Town & Country/Architectural Review Board: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Town & Country/Planning & Zoning Commission: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Des Peres/Planning and Zoning Commission: HTTP 522 for https://www.desperesmo.org/AgendaCenter; Town & Country/Board of Aldermen: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Des Peres/Board of Adjustment: HTTP 522 for https://www.desperesmo.org/AgendaCenter; Valley Park/Planning & Zoning Commission: HTTP 522 for https://www.valleyparkmo.org/AgendaCenter; Des Peres/Board of Aldermen: HTTP 522 for https://www.desperesmo.org/AgendaCenter; Town & Country/Board of Adjustment: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Valley Park/Community Enhancement - Economic Development Committee: HTTP 522 for https://www.valleyparkmo.org/AgendaCenter; Valley Park/Board of Aldermen: HTTP 522 for https://www.valleyparkmo.org/AgendaCenter."
+        "lastSuccess": "2026-12-01T11:01:08.795Z",
+        "message": "civicsignal:brief ran but was unhealthy: stale=24."
       },
       {
         "type": "signal_river_risk",
@@ -1379,20 +1391,32 @@
         "signal": true,
         "job": "insights:river-risk",
         "expected": "elevated",
-        "message": "River freight risk is ELEVATED (63/100). St. Louis 4.5 ft; barges $20.73/ton (2.18x normal). https://insights.stluker.com/#river"
+        "message": "River freight risk is ELEVATED (65/100). St. Louis 4.5 ft; barges $20.73/ton (2.18x normal). https://insights.stluker.com/#river"
       }
     ]
   },
   "autoRecommendations": [
     {
       "icon": "🟠",
-      "title": "civicsignal:brief ran but was unhealthy: Town & Country/Architectural Review Board: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Town & Country/Planning & Zoning Commission: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Des Peres/Planning and Zoning Commission: HTTP 522 for https://www.desperesmo.org/AgendaCenter; Town & Country/Board of Aldermen: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Des Peres/Board of Adjustment: HTTP 522 for https://www.desperesmo.org/AgendaCenter; Valley Park/Planning & Zoning Commission: HTTP 522 for https://www.valleyparkmo.org/AgendaCenter; Des Peres/Board of Aldermen: HTTP 522 for https://www.desperesmo.org/AgendaCenter; Town & Country/Board of Adjustment: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Valley Park/Community Enhancement - Economic Development Committee: HTTP 522 for https://www.valleyparkmo.org/AgendaCenter; Valley Park/Board of Aldermen: HTTP 522 for https://www.valleyparkmo.org/AgendaCenter.",
+      "title": "stl-dispatcher:earth-ingest ran but output was degraded: EONET fetch failed (degrading to empty): EONET returned 429.",
+      "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_degraded).",
+      "cat": "DRIFT"
+    },
+    {
+      "icon": "🔴",
+      "title": "podcast:feed has nothing for its 2026-12-01 09:00 UTC slot (latest: 2026-11-01 09:00 UTC).",
+      "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_stale).",
+      "cat": "CRITICAL"
+    },
+    {
+      "icon": "🟠",
+      "title": "civicsignal:brief ran but was unhealthy: stale=24.",
       "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_degraded).",
       "cat": "DRIFT"
     },
     {
       "icon": "🟠",
-      "title": "River freight risk is ELEVATED (63/100). St. Louis 4.5 ft; barges $20.73/ton (2.18x normal). https://insights.stluker.com/#river",
+      "title": "River freight risk is ELEVATED (65/100). St. Louis 4.5 ft; barges $20.73/ton (2.18x normal). https://insights.stluker.com/#river",
       "detail": "Auto-detected by stl-status-sync reconciliation (signal_river_risk).",
       "cat": "SIGNAL"
     }
