@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-03",
-    "version": "3.186"
+    "lastUpdated": "2026-12-04",
+    "version": "3.187"
   },
   "stats": {
     "totalSites": 30,
@@ -796,7 +796,7 @@
       "USGS HANS"
     ],
     "workers": {
-      "generatedAt": "2026-12-03T11:56:08.706Z",
+      "generatedAt": "2026-12-04T11:56:18.566Z",
       "source": "cloudflare-api",
       "scripts": {
         "ai-daily": {
@@ -1308,17 +1308,17 @@
       }
     },
     "elevenlabs": {
-      "fetchedAt": "2026-12-03T11:55:53.601Z",
+      "fetchedAt": "2026-12-04T11:56:03.103Z",
       "tier": "creator",
       "limit": 263972,
-      "used": 16989,
-      "remaining": 246983,
+      "used": 19746,
+      "remaining": 244226,
       "resetAt": "2026-12-22T00:15:38.000Z",
-      "daysLeft": 18.5,
-      "burnPerDay": 1221,
+      "daysLeft": 17.5,
+      "burnPerDay": 1598,
       "burnBasis": "last 6 days",
-      "projectedAtReset": 224372,
-      "projectedMonthly": 36640,
+      "projectedAtReset": 216239,
+      "projectedMonthly": 47940,
       "runOutAt": null,
       "history": [
         {
@@ -1364,13 +1364,17 @@
         {
           "date": "2026-12-03",
           "used": 16989
+        },
+        {
+          "date": "2026-12-04",
+          "used": 19746
         }
       ]
     }
   },
   "verification": {
-    "ranAt": "2026-12-03T11:56:08.706Z",
-    "findingsCount": 4,
+    "ranAt": "2026-12-04T11:56:18.566Z",
+    "findingsCount": 2,
     "findings": [
       {
         "type": "heartbeat_stale",
@@ -1380,26 +1384,12 @@
         "message": "podcast:feed has nothing for its 2026-12-01 09:00 UTC slot (latest: 2026-11-01 09:00 UTC)."
       },
       {
-        "type": "heartbeat_stale",
-        "severity": "critical",
-        "job": "trackers:grid",
-        "lastSuccess": "2026-12-02T09:46:15.152Z",
-        "message": "The grid tracker's pipeline has stopped (last verified 2026-12-02T09:46:15.152Z); the page is showing old data."
-      },
-      {
-        "type": "heartbeat_degraded",
-        "severity": "warning",
-        "job": "insights:daily",
-        "expected": "grid",
-        "message": "insights' daily refresh ran but these jobs failed: grid."
-      },
-      {
         "type": "signal_river_risk",
         "severity": "warning",
         "signal": true,
         "job": "insights:river-risk",
         "expected": "elevated",
-        "message": "River freight risk is ELEVATED (64/100). St. Louis 4.0 ft; barges $20.73/ton (2.18x normal). https://insights.stluker.com/#river"
+        "message": "River freight risk is ELEVATED (64/100). St. Louis 3.9 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river"
       }
     ]
   },
@@ -1411,20 +1401,8 @@
       "cat": "CRITICAL"
     },
     {
-      "icon": "🔴",
-      "title": "The grid tracker's pipeline has stopped (last verified 2026-12-02T09:46:15.152Z); the page is showing old data.",
-      "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_stale).",
-      "cat": "CRITICAL"
-    },
-    {
       "icon": "🟠",
-      "title": "insights' daily refresh ran but these jobs failed: grid.",
-      "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_degraded).",
-      "cat": "DRIFT"
-    },
-    {
-      "icon": "🟠",
-      "title": "River freight risk is ELEVATED (64/100). St. Louis 4.0 ft; barges $20.73/ton (2.18x normal). https://insights.stluker.com/#river",
+      "title": "River freight risk is ELEVATED (64/100). St. Louis 3.9 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river",
       "detail": "Auto-detected by stl-status-sync reconciliation (signal_river_risk).",
       "cat": "SIGNAL"
     }
