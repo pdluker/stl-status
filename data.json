@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-04",
-    "version": "3.187"
+    "lastUpdated": "2026-12-05",
+    "version": "3.188"
   },
   "stats": {
     "totalSites": 30,
@@ -796,7 +796,7 @@
       "USGS HANS"
     ],
     "workers": {
-      "generatedAt": "2026-12-04T11:56:18.566Z",
+      "generatedAt": "2026-12-05T11:55:59.985Z",
       "source": "cloudflare-api",
       "scripts": {
         "ai-daily": {
@@ -1308,17 +1308,17 @@
       }
     },
     "elevenlabs": {
-      "fetchedAt": "2026-12-04T11:56:03.103Z",
+      "fetchedAt": "2026-12-05T11:55:50.440Z",
       "tier": "creator",
       "limit": 263972,
-      "used": 19746,
-      "remaining": 244226,
+      "used": 20278,
+      "remaining": 243694,
       "resetAt": "2026-12-22T00:15:38.000Z",
-      "daysLeft": 17.5,
-      "burnPerDay": 1598,
+      "daysLeft": 16.5,
+      "burnPerDay": 1597,
       "burnBasis": "last 6 days",
-      "projectedAtReset": 216239,
-      "projectedMonthly": 47940,
+      "projectedAtReset": 217316,
+      "projectedMonthly": 47920,
       "runOutAt": null,
       "history": [
         {
@@ -1368,12 +1368,16 @@
         {
           "date": "2026-12-04",
           "used": 19746
+        },
+        {
+          "date": "2026-12-05",
+          "used": 20278
         }
       ]
     }
   },
   "verification": {
-    "ranAt": "2026-12-04T11:56:18.566Z",
+    "ranAt": "2026-12-05T11:55:59.985Z",
     "findingsCount": 2,
     "findings": [
       {
@@ -1389,7 +1393,7 @@
         "signal": true,
         "job": "insights:river-risk",
         "expected": "elevated",
-        "message": "River freight risk is ELEVATED (64/100). St. Louis 3.9 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river"
+        "message": "River freight risk is ELEVATED (66/100). St. Louis 3.6 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river"
       }
     ]
   },
@@ -1402,7 +1406,7 @@
     },
     {
       "icon": "🟠",
-      "title": "River freight risk is ELEVATED (64/100). St. Louis 3.9 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river",
+      "title": "River freight risk is ELEVATED (66/100). St. Louis 3.6 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river",
       "detail": "Auto-detected by stl-status-sync reconciliation (signal_river_risk).",
       "cat": "SIGNAL"
     }
