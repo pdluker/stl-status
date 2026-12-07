@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-06",
-    "version": "3.189"
+    "lastUpdated": "2026-12-07",
+    "version": "3.190"
   },
   "stats": {
     "totalSites": 30,
@@ -796,7 +796,7 @@
       "USGS HANS"
     ],
     "workers": {
-      "generatedAt": "2026-12-06T11:56:32.250Z",
+      "generatedAt": "2026-12-07T11:56:36.937Z",
       "source": "cloudflare-api",
       "scripts": {
         "ai-daily": {
@@ -1308,17 +1308,17 @@
       }
     },
     "elevenlabs": {
-      "fetchedAt": "2026-12-06T11:56:00.733Z",
+      "fetchedAt": "2026-12-07T11:56:03.576Z",
       "tier": "creator",
       "limit": 263972,
-      "used": 20838,
-      "remaining": 243134,
+      "used": 22240,
+      "remaining": 241732,
       "resetAt": "2026-12-22T00:15:38.000Z",
-      "daysLeft": 15.5,
-      "burnPerDay": 1469,
+      "daysLeft": 14.5,
+      "burnPerDay": 1318,
       "burnBasis": "last 6 days",
-      "projectedAtReset": 220339,
-      "projectedMonthly": 44080,
+      "projectedAtReset": 222603,
+      "projectedMonthly": 39540,
       "runOutAt": null,
       "history": [
         {
@@ -1376,14 +1376,25 @@
         {
           "date": "2026-12-06",
           "used": 20838
+        },
+        {
+          "date": "2026-12-07",
+          "used": 22240
         }
       ]
     }
   },
   "verification": {
-    "ranAt": "2026-12-06T11:56:32.250Z",
-    "findingsCount": 2,
+    "ranAt": "2026-12-07T11:56:36.937Z",
+    "findingsCount": 4,
     "findings": [
+      {
+        "type": "heartbeat_degraded",
+        "severity": "warning",
+        "job": "stl-dispatcher:earth-ingest",
+        "lastSuccess": "2026-12-07T11:15:41.264Z",
+        "message": "stl-dispatcher:earth-ingest ran but output was degraded: EONET fetch failed (degrading to empty): EONET returned 429."
+      },
       {
         "type": "heartbeat_stale",
         "severity": "critical",
@@ -1392,16 +1403,29 @@
         "message": "podcast:feed has nothing for its 2026-12-01 09:00 UTC slot (latest: 2026-11-01 09:00 UTC)."
       },
       {
+        "type": "heartbeat_degraded",
+        "severity": "warning",
+        "job": "civicsignal:brief",
+        "lastSuccess": "2026-12-07T11:00:45.339Z",
+        "message": "civicsignal:brief ran but was unhealthy: stale=24."
+      },
+      {
         "type": "signal_river_risk",
         "severity": "warning",
         "signal": true,
         "job": "insights:river-risk",
         "expected": "elevated",
-        "message": "River freight risk is ELEVATED (65/100). St. Louis 3.6 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river"
+        "message": "River freight risk is ELEVATED (57/100). St. Louis 5.7 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river"
       }
     ]
   },
   "autoRecommendations": [
+    {
+      "icon": "🟠",
+      "title": "stl-dispatcher:earth-ingest ran but output was degraded: EONET fetch failed (degrading to empty): EONET returned 429.",
+      "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_degraded).",
+      "cat": "DRIFT"
+    },
     {
       "icon": "🔴",
       "title": "podcast:feed has nothing for its 2026-12-01 09:00 UTC slot (latest: 2026-11-01 09:00 UTC).",
@@ -1410,7 +1434,13 @@
     },
     {
       "icon": "🟠",
-      "title": "River freight risk is ELEVATED (65/100). St. Louis 3.6 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river",
+      "title": "civicsignal:brief ran but was unhealthy: stale=24.",
+      "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_degraded).",
+      "cat": "DRIFT"
+    },
+    {
+      "icon": "🟠",
+      "title": "River freight risk is ELEVATED (57/100). St. Louis 5.7 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river",
       "detail": "Auto-detected by stl-status-sync reconciliation (signal_river_risk).",
       "cat": "SIGNAL"
     }
