@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-08",
-    "version": "3.191"
+    "lastUpdated": "2026-12-09",
+    "version": "3.192"
   },
   "stats": {
     "totalSites": 30,
@@ -796,7 +796,7 @@
       "USGS HANS"
     ],
     "workers": {
-      "generatedAt": "2026-12-08T11:56:54.439Z",
+      "generatedAt": "2026-12-09T11:56:09.934Z",
       "source": "cloudflare-api",
       "scripts": {
         "ai-daily": {
@@ -1308,17 +1308,17 @@
       }
     },
     "elevenlabs": {
-      "fetchedAt": "2026-12-08T11:56:12.675Z",
+      "fetchedAt": "2026-12-09T11:55:55.506Z",
       "tier": "creator",
       "limit": 263972,
-      "used": 24535,
-      "remaining": 239437,
+      "used": 26816,
+      "remaining": 237156,
       "resetAt": "2026-12-22T00:15:38.000Z",
-      "daysLeft": 13.5,
-      "burnPerDay": 1343,
+      "daysLeft": 12.5,
+      "burnPerDay": 1638,
       "burnBasis": "last 6 days",
-      "projectedAtReset": 221288,
-      "projectedMonthly": 40290,
+      "projectedAtReset": 216661,
+      "projectedMonthly": 49135,
       "runOutAt": null,
       "history": [
         {
@@ -1384,19 +1384,23 @@
         {
           "date": "2026-12-08",
           "used": 24535
+        },
+        {
+          "date": "2026-12-09",
+          "used": 26816
         }
       ]
     }
   },
   "verification": {
-    "ranAt": "2026-12-08T11:56:54.439Z",
+    "ranAt": "2026-12-09T11:56:09.934Z",
     "findingsCount": 3,
     "findings": [
       {
         "type": "heartbeat_degraded",
         "severity": "warning",
         "job": "stl-dispatcher:earth-ingest",
-        "lastSuccess": "2026-12-08T11:15:40.358Z",
+        "lastSuccess": "2026-12-09T11:15:40.324Z",
         "message": "stl-dispatcher:earth-ingest ran but output was degraded: EONET fetch failed (degrading to empty): EONET returned 429."
       },
       {
@@ -1412,7 +1416,7 @@
         "signal": true,
         "job": "insights:river-risk",
         "expected": "elevated",
-        "message": "River freight risk is ELEVATED (49/100). St. Louis 8.0 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river"
+        "message": "River freight risk is ELEVATED (44/100). St. Louis 9.9 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river"
       }
     ]
   },
@@ -1431,7 +1435,7 @@
     },
     {
       "icon": "🟠",
-      "title": "River freight risk is ELEVATED (49/100). St. Louis 8.0 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river",
+      "title": "River freight risk is ELEVATED (44/100). St. Louis 9.9 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river",
       "detail": "Auto-detected by stl-status-sync reconciliation (signal_river_risk).",
       "cat": "SIGNAL"
     }
