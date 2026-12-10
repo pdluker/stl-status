@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-09",
-    "version": "3.192"
+    "lastUpdated": "2026-12-10",
+    "version": "3.193"
   },
   "stats": {
     "totalSites": 30,
@@ -796,7 +796,7 @@
       "USGS HANS"
     ],
     "workers": {
-      "generatedAt": "2026-12-09T11:56:09.934Z",
+      "generatedAt": "2026-12-10T11:56:05.105Z",
       "source": "cloudflare-api",
       "scripts": {
         "ai-daily": {
@@ -1308,17 +1308,17 @@
       }
     },
     "elevenlabs": {
-      "fetchedAt": "2026-12-09T11:55:55.506Z",
+      "fetchedAt": "2026-12-10T11:55:52.794Z",
       "tier": "creator",
       "limit": 263972,
-      "used": 26816,
-      "remaining": 237156,
+      "used": 27478,
+      "remaining": 236494,
       "resetAt": "2026-12-22T00:15:38.000Z",
-      "daysLeft": 12.5,
-      "burnPerDay": 1638,
+      "daysLeft": 11.5,
+      "burnPerDay": 1289,
       "burnBasis": "last 6 days",
-      "projectedAtReset": 216661,
-      "projectedMonthly": 49135,
+      "projectedAtReset": 221657,
+      "projectedMonthly": 38660,
       "runOutAt": null,
       "history": [
         {
@@ -1388,19 +1388,23 @@
         {
           "date": "2026-12-09",
           "used": 26816
+        },
+        {
+          "date": "2026-12-10",
+          "used": 27478
         }
       ]
     }
   },
   "verification": {
-    "ranAt": "2026-12-09T11:56:09.934Z",
-    "findingsCount": 3,
+    "ranAt": "2026-12-10T11:56:05.105Z",
+    "findingsCount": 4,
     "findings": [
       {
         "type": "heartbeat_degraded",
         "severity": "warning",
         "job": "stl-dispatcher:earth-ingest",
-        "lastSuccess": "2026-12-09T11:15:40.324Z",
+        "lastSuccess": "2026-12-10T11:15:41.085Z",
         "message": "stl-dispatcher:earth-ingest ran but output was degraded: EONET fetch failed (degrading to empty): EONET returned 429."
       },
       {
@@ -1416,7 +1420,14 @@
         "signal": true,
         "job": "insights:river-risk",
         "expected": "elevated",
-        "message": "River freight risk is ELEVATED (44/100). St. Louis 9.9 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river"
+        "message": "River freight risk is ELEVATED (45/100). St. Louis 9.9 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river"
+      },
+      {
+        "type": "heartbeat_stale",
+        "severity": "warning",
+        "job": "space:ll2-launches-action",
+        "lastSuccess": "2026-12-09T20:28:41.101Z",
+        "message": "Launch schedule in SPACE_KV is 15h old (expected < 14h). The pdluker/space \"Fetch launch schedule to KV\" GitHub Action is failing -- check its run log; a KV write HTTP 401 means its CF_API_TOKEN secret needs replacing."
       }
     ]
   },
@@ -1435,9 +1446,15 @@
     },
     {
       "icon": "🟠",
-      "title": "River freight risk is ELEVATED (44/100). St. Louis 9.9 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river",
+      "title": "River freight risk is ELEVATED (45/100). St. Louis 9.9 ft; barges $20.59/ton (2.15x normal). https://insights.stluker.com/#river",
       "detail": "Auto-detected by stl-status-sync reconciliation (signal_river_risk).",
       "cat": "SIGNAL"
+    },
+    {
+      "icon": "🟠",
+      "title": "Launch schedule in SPACE_KV is 15h old (expected < 14h). The pdluker/space \"Fetch launch schedule to KV\" GitHub Action is failing -- check its run log; a KV write HTTP 401 means its CF_API_TOKEN secret needs replacing.",
+      "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_stale).",
+      "cat": "DRIFT"
     }
   ]
 }
