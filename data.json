@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-14",
-    "version": "3.197"
+    "lastUpdated": "2026-12-15",
+    "version": "3.198"
   },
   "stats": {
     "totalSites": 30,
@@ -796,7 +796,7 @@
       "USGS HANS"
     ],
     "workers": {
-      "generatedAt": "2026-12-14T11:56:21.248Z",
+      "generatedAt": "2026-12-15T11:56:10.940Z",
       "source": "cloudflare-api",
       "scripts": {
         "ai-daily": {
@@ -1308,17 +1308,17 @@
       }
     },
     "elevenlabs": {
-      "fetchedAt": "2026-12-14T11:56:01.489Z",
+      "fetchedAt": "2026-12-15T11:55:53.180Z",
       "tier": "creator",
       "limit": 263972,
-      "used": 32738,
-      "remaining": 231234,
+      "used": 35086,
+      "remaining": 228886,
       "resetAt": "2026-12-22T00:15:38.000Z",
-      "daysLeft": 7.5,
-      "burnPerDay": 1367,
+      "daysLeft": 6.5,
+      "burnPerDay": 1378,
       "burnBasis": "last 6 days",
-      "projectedAtReset": 220962,
-      "projectedMonthly": 41015,
+      "projectedAtReset": 219908,
+      "projectedMonthly": 41350,
       "runOutAt": null,
       "history": [
         {
@@ -1408,12 +1408,16 @@
         {
           "date": "2026-12-14",
           "used": 32738
+        },
+        {
+          "date": "2026-12-15",
+          "used": 35086
         }
       ]
     }
   },
   "verification": {
-    "ranAt": "2026-12-14T11:56:21.248Z",
+    "ranAt": "2026-12-15T11:56:10.940Z",
     "findingsCount": 3,
     "findings": [
       {
@@ -1427,8 +1431,8 @@
         "type": "heartbeat_degraded",
         "severity": "warning",
         "job": "civicsignal:brief",
-        "lastSuccess": "2026-12-14T11:00:46.297Z",
-        "message": "civicsignal:brief ran but was unhealthy: stale=24."
+        "lastSuccess": "2026-12-15T11:00:45.300Z",
+        "message": "civicsignal:brief ran but was unhealthy: stale=1."
       },
       {
         "type": "signal_river_risk",
@@ -1436,7 +1440,7 @@
         "signal": true,
         "job": "insights:river-risk",
         "expected": "elevated",
-        "message": "River freight risk is ELEVATED (53/100). St. Louis 7.8 ft; barges $20.21/ton (2.07x normal). https://insights.stluker.com/#river"
+        "message": "River freight risk is ELEVATED (56/100). St. Louis 7.1 ft; barges $20.21/ton (2.07x normal). https://insights.stluker.com/#river"
       }
     ]
   },
@@ -1449,13 +1453,13 @@
     },
     {
       "icon": "🟠",
-      "title": "civicsignal:brief ran but was unhealthy: stale=24.",
+      "title": "civicsignal:brief ran but was unhealthy: stale=1.",
       "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_degraded).",
       "cat": "DRIFT"
     },
     {
       "icon": "🟠",
-      "title": "River freight risk is ELEVATED (53/100). St. Louis 7.8 ft; barges $20.21/ton (2.07x normal). https://insights.stluker.com/#river",
+      "title": "River freight risk is ELEVATED (56/100). St. Louis 7.1 ft; barges $20.21/ton (2.07x normal). https://insights.stluker.com/#river",
       "detail": "Auto-detected by stl-status-sync reconciliation (signal_river_risk).",
       "cat": "SIGNAL"
     }
