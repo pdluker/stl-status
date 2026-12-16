@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-15",
-    "version": "3.198"
+    "lastUpdated": "2026-12-16",
+    "version": "3.199"
   },
   "stats": {
     "totalSites": 30,
@@ -796,7 +796,7 @@
       "USGS HANS"
     ],
     "workers": {
-      "generatedAt": "2026-12-15T11:56:10.940Z",
+      "generatedAt": "2026-12-16T11:56:06.743Z",
       "source": "cloudflare-api",
       "scripts": {
         "ai-daily": {
@@ -1308,17 +1308,17 @@
       }
     },
     "elevenlabs": {
-      "fetchedAt": "2026-12-15T11:55:53.180Z",
+      "fetchedAt": "2026-12-16T11:55:54.861Z",
       "tier": "creator",
       "limit": 263972,
-      "used": 35086,
-      "remaining": 228886,
+      "used": 37348,
+      "remaining": 226624,
       "resetAt": "2026-12-22T00:15:38.000Z",
-      "daysLeft": 6.5,
-      "burnPerDay": 1378,
+      "daysLeft": 5.5,
+      "burnPerDay": 1645,
       "burnBasis": "last 6 days",
-      "projectedAtReset": 219908,
-      "projectedMonthly": 41350,
+      "projectedAtReset": 217554,
+      "projectedMonthly": 49350,
       "runOutAt": null,
       "history": [
         {
@@ -1412,14 +1412,25 @@
         {
           "date": "2026-12-15",
           "used": 35086
+        },
+        {
+          "date": "2026-12-16",
+          "used": 37348
         }
       ]
     }
   },
   "verification": {
-    "ranAt": "2026-12-15T11:56:10.940Z",
-    "findingsCount": 3,
+    "ranAt": "2026-12-16T11:56:06.743Z",
+    "findingsCount": 5,
     "findings": [
+      {
+        "type": "heartbeat_degraded",
+        "severity": "warning",
+        "job": "stl-dispatcher:earth-ingest",
+        "lastSuccess": "2026-12-16T11:15:59.966Z",
+        "message": "stl-dispatcher:earth-ingest ran but output was degraded: EONET fetch failed (degrading to empty): The operation was aborted."
+      },
       {
         "type": "heartbeat_stale",
         "severity": "critical",
@@ -1431,8 +1442,15 @@
         "type": "heartbeat_degraded",
         "severity": "warning",
         "job": "civicsignal:brief",
-        "lastSuccess": "2026-12-15T11:00:45.300Z",
+        "lastSuccess": "2026-12-16T11:00:46.099Z",
         "message": "civicsignal:brief ran but was unhealthy: stale=1."
+      },
+      {
+        "type": "heartbeat_stale",
+        "severity": "critical",
+        "job": "trackers:grid",
+        "lastSuccess": "2026-12-16T10:45:56.384Z",
+        "message": "The grid tracker's pipeline has stopped (last verified 2026-12-16T10:45:56.384Z); the page is showing old data."
       },
       {
         "type": "signal_river_risk",
@@ -1446,6 +1464,12 @@
   },
   "autoRecommendations": [
     {
+      "icon": "🟠",
+      "title": "stl-dispatcher:earth-ingest ran but output was degraded: EONET fetch failed (degrading to empty): The operation was aborted.",
+      "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_degraded).",
+      "cat": "DRIFT"
+    },
+    {
       "icon": "🔴",
       "title": "podcast:feed has nothing for its 2026-12-01 09:00 UTC slot (latest: 2026-11-01 09:00 UTC).",
       "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_stale).",
@@ -1456,6 +1480,12 @@
       "title": "civicsignal:brief ran but was unhealthy: stale=1.",
       "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_degraded).",
       "cat": "DRIFT"
+    },
+    {
+      "icon": "🔴",
+      "title": "The grid tracker's pipeline has stopped (last verified 2026-12-16T10:45:56.384Z); the page is showing old data.",
+      "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_stale).",
+      "cat": "CRITICAL"
     },
     {
       "icon": "🟠",
