@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-22",
-    "version": "3.205"
+    "lastUpdated": "2026-12-23",
+    "version": "3.206"
   },
   "stats": {
     "totalSites": 30,
@@ -796,7 +796,7 @@
       "USGS HANS"
     ],
     "workers": {
-      "generatedAt": "2026-12-22T11:56:35.331Z",
+      "generatedAt": "2026-12-23T11:56:12.909Z",
       "source": "cloudflare-api",
       "scripts": {
         "ai-daily": {
@@ -844,7 +844,7 @@
           ]
         },
         "civicsignal": {
-          "modifiedOn": "2026-10-21T01:43:08.777178Z",
+          "modifiedOn": "2026-12-22T19:57:46.252412Z",
           "crons": [
             "0 11 * * MON-FRI"
           ],
@@ -1308,28 +1308,32 @@
       }
     },
     "elevenlabs": {
-      "fetchedAt": "2026-12-22T11:56:02.182Z",
+      "fetchedAt": "2026-12-23T11:55:55.313Z",
       "tier": "creator",
       "limit": 341388,
-      "used": 1666,
-      "remaining": 339722,
+      "used": 3969,
+      "remaining": 337419,
       "resetAt": "2027-01-22T00:15:38.000Z",
-      "daysLeft": 30.5,
-      "burnPerDay": 3332,
+      "daysLeft": 29.5,
+      "burnPerDay": 2670,
       "burnBasis": "cycle average",
-      "projectedAtReset": 238051,
-      "projectedMonthly": 99960,
+      "projectedAtReset": 258607,
+      "projectedMonthly": 80111,
       "runOutAt": null,
       "history": [
         {
           "date": "2026-12-22",
           "used": 1666
+        },
+        {
+          "date": "2026-12-23",
+          "used": 3969
         }
       ]
     }
   },
   "verification": {
-    "ranAt": "2026-12-22T11:56:35.331Z",
+    "ranAt": "2026-12-23T11:56:12.909Z",
     "findingsCount": 3,
     "findings": [
       {
@@ -1343,16 +1347,16 @@
         "type": "heartbeat_degraded",
         "severity": "warning",
         "job": "civicsignal:brief",
-        "lastSuccess": "2026-12-22T11:01:15.974Z",
-        "message": "civicsignal:brief ran but was unhealthy: Town & Country/Planning & Zoning Commission: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Town & Country/Architectural Review Board: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Town & Country/Board of Aldermen: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Town & Country/Board of Adjustment: HTTP 522 for https://www.town-and-country.org/AgendaCenter; stale=1."
+        "lastSuccess": "2026-12-23T11:02:06.539Z",
+        "message": "civicsignal:brief ran but was unhealthy: Town & Country/Planning & Zoning Commission: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Town & Country/Architectural Review Board: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Town & Country/Board of Aldermen: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Des Peres/Board of Adjustment: HTTP 522 for https://www.desperesmo.org/AgendaCenter; Des Peres/Planning and Zoning Commission: HTTP 522 for https://www.desperesmo.org/AgendaCenter; Des Peres/Board of Aldermen: HTTP 522 for https://www.desperesmo.org/AgendaCenter; Town & Country/Board of Adjustment: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Valley Park/Community Enhancement - Economic Development Committee: HTTP 522 for https://www.valleyparkmo.org/AgendaCenter; Valley Park/Board of Aldermen: HTTP 522 for https://www.valleyparkmo.org/AgendaCenter; Valley Park/Planning & Zoning Commission: HTTP 522 for https://www.valleyparkmo.org/AgendaCenter."
       },
       {
         "type": "signal_river_risk",
         "severity": "warning",
         "signal": true,
         "job": "insights:river-risk",
-        "expected": "elevated",
-        "message": "River freight risk is ELEVATED (66/100). St. Louis 3.9 ft; barges $20.34/ton (2.13x normal). https://insights.stluker.com/#river"
+        "expected": "high",
+        "message": "River freight risk is HIGH (71/100). St. Louis 2.5 ft; barges $20.34/ton (2.13x normal). https://insights.stluker.com/#river"
       }
     ]
   },
@@ -1365,13 +1369,13 @@
     },
     {
       "icon": "🟠",
-      "title": "civicsignal:brief ran but was unhealthy: Town & Country/Planning & Zoning Commission: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Town & Country/Architectural Review Board: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Town & Country/Board of Aldermen: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Town & Country/Board of Adjustment: HTTP 522 for https://www.town-and-country.org/AgendaCenter; stale=1.",
+      "title": "civicsignal:brief ran but was unhealthy: Town & Country/Planning & Zoning Commission: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Town & Country/Architectural Review Board: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Town & Country/Board of Aldermen: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Des Peres/Board of Adjustment: HTTP 522 for https://www.desperesmo.org/AgendaCenter; Des Peres/Planning and Zoning Commission: HTTP 522 for https://www.desperesmo.org/AgendaCenter; Des Peres/Board of Aldermen: HTTP 522 for https://www.desperesmo.org/AgendaCenter; Town & Country/Board of Adjustment: HTTP 522 for https://www.town-and-country.org/AgendaCenter; Valley Park/Community Enhancement - Economic Development Committee: HTTP 522 for https://www.valleyparkmo.org/AgendaCenter; Valley Park/Board of Aldermen: HTTP 522 for https://www.valleyparkmo.org/AgendaCenter; Valley Park/Planning & Zoning Commission: HTTP 522 for https://www.valleyparkmo.org/AgendaCenter.",
       "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_degraded).",
       "cat": "DRIFT"
     },
     {
       "icon": "🟠",
-      "title": "River freight risk is ELEVATED (66/100). St. Louis 3.9 ft; barges $20.34/ton (2.13x normal). https://insights.stluker.com/#river",
+      "title": "River freight risk is HIGH (71/100). St. Louis 2.5 ft; barges $20.34/ton (2.13x normal). https://insights.stluker.com/#river",
       "detail": "Auto-detected by stl-status-sync reconciliation (signal_river_risk).",
       "cat": "SIGNAL"
     }
