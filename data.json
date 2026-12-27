@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-26",
-    "version": "3.209"
+    "lastUpdated": "2026-12-27",
+    "version": "3.210"
   },
   "stats": {
     "totalSites": 30,
@@ -796,7 +796,7 @@
       "USGS HANS"
     ],
     "workers": {
-      "generatedAt": "2026-12-26T11:56:38.882Z",
+      "generatedAt": "2026-12-27T11:56:04.474Z",
       "source": "cloudflare-api",
       "scripts": {
         "ai-daily": {
@@ -1308,17 +1308,17 @@
       }
     },
     "elevenlabs": {
-      "fetchedAt": "2026-12-26T11:56:03.514Z",
+      "fetchedAt": "2026-12-27T11:55:53.082Z",
       "tier": "creator",
       "limit": 341388,
-      "used": 7741,
-      "remaining": 333647,
+      "used": 8295,
+      "remaining": 333093,
       "resetAt": "2027-01-22T00:15:38.000Z",
-      "daysLeft": 26.5,
-      "burnPerDay": 1519,
-      "burnBasis": "last 4 days",
-      "projectedAtReset": 293379,
-      "projectedMonthly": 45563,
+      "daysLeft": 25.5,
+      "burnPerDay": 1326,
+      "burnBasis": "last 5 days",
+      "projectedAtReset": 299267,
+      "projectedMonthly": 39774,
       "runOutAt": null,
       "history": [
         {
@@ -1340,20 +1340,24 @@
         {
           "date": "2026-12-26",
           "used": 7741
+        },
+        {
+          "date": "2026-12-27",
+          "used": 8295
         }
       ]
     }
   },
   "verification": {
-    "ranAt": "2026-12-26T11:56:38.882Z",
-    "findingsCount": 3,
+    "ranAt": "2026-12-27T11:56:04.474Z",
+    "findingsCount": 4,
     "findings": [
       {
         "type": "heartbeat_degraded",
         "severity": "warning",
-        "job": "stl-dispatcher:earth-ingest",
-        "lastSuccess": "2026-12-26T11:15:42.903Z",
-        "message": "stl-dispatcher:earth-ingest ran but output was degraded: EONET fetch failed (degrading to empty): EONET returned 429."
+        "job": "stl-dispatcher:space-ingest",
+        "lastSuccess": "2026-12-27T11:11:02.089Z",
+        "message": "stl-dispatcher:space-ingest ran but output was degraded: launches carried forward from 2026-12-26T11:10:08.479Z."
       },
       {
         "type": "heartbeat_stale",
@@ -1368,14 +1372,21 @@
         "signal": true,
         "job": "insights:river-risk",
         "expected": "high",
-        "message": "River freight risk is HIGH (70/100). St. Louis 2.7 ft; barges $20.26/ton (2.13x normal). https://insights.stluker.com/#river"
+        "message": "River freight risk is HIGH (68/100). St. Louis 3.6 ft; barges $20.26/ton (2.13x normal). https://insights.stluker.com/#river"
+      },
+      {
+        "type": "heartbeat_stale",
+        "severity": "warning",
+        "job": "space:ll2-launches-action",
+        "lastSuccess": "2026-12-25T22:40:39.288Z",
+        "message": "Launch schedule in SPACE_KV is 37h old (expected < 14h). The pdluker/space \"Fetch launch schedule to KV\" GitHub Action is failing -- check its run log; a KV write HTTP 401 means its CF_API_TOKEN secret needs replacing."
       }
     ]
   },
   "autoRecommendations": [
     {
       "icon": "🟠",
-      "title": "stl-dispatcher:earth-ingest ran but output was degraded: EONET fetch failed (degrading to empty): EONET returned 429.",
+      "title": "stl-dispatcher:space-ingest ran but output was degraded: launches carried forward from 2026-12-26T11:10:08.479Z.",
       "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_degraded).",
       "cat": "DRIFT"
     },
@@ -1387,9 +1398,15 @@
     },
     {
       "icon": "🟠",
-      "title": "River freight risk is HIGH (70/100). St. Louis 2.7 ft; barges $20.26/ton (2.13x normal). https://insights.stluker.com/#river",
+      "title": "River freight risk is HIGH (68/100). St. Louis 3.6 ft; barges $20.26/ton (2.13x normal). https://insights.stluker.com/#river",
       "detail": "Auto-detected by stl-status-sync reconciliation (signal_river_risk).",
       "cat": "SIGNAL"
+    },
+    {
+      "icon": "🟠",
+      "title": "Launch schedule in SPACE_KV is 37h old (expected < 14h). The pdluker/space \"Fetch launch schedule to KV\" GitHub Action is failing -- check its run log; a KV write HTTP 401 means its CF_API_TOKEN secret needs replacing.",
+      "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_stale).",
+      "cat": "DRIFT"
     }
   ]
 }
