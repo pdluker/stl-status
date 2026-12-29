@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-28",
-    "version": "3.211"
+    "lastUpdated": "2026-12-29",
+    "version": "3.212"
   },
   "stats": {
     "totalSites": 30,
@@ -796,7 +796,7 @@
       "USGS HANS"
     ],
     "workers": {
-      "generatedAt": "2026-12-28T11:56:08.694Z",
+      "generatedAt": "2026-12-29T11:56:39.873Z",
       "source": "cloudflare-api",
       "scripts": {
         "ai-daily": {
@@ -1308,17 +1308,17 @@
       }
     },
     "elevenlabs": {
-      "fetchedAt": "2026-12-28T11:55:55.001Z",
+      "fetchedAt": "2026-12-29T11:56:04.499Z",
       "tier": "creator",
       "limit": 341388,
-      "used": 9595,
-      "remaining": 331793,
+      "used": 11908,
+      "remaining": 329480,
       "resetAt": "2027-01-22T00:15:38.000Z",
-      "daysLeft": 24.5,
-      "burnPerDay": 1322,
+      "daysLeft": 23.5,
+      "burnPerDay": 1323,
       "burnBasis": "last 6 days",
-      "projectedAtReset": 299398,
-      "projectedMonthly": 39645,
+      "projectedAtReset": 298368,
+      "projectedMonthly": 39695,
       "runOutAt": null,
       "history": [
         {
@@ -1348,20 +1348,31 @@
         {
           "date": "2026-12-28",
           "used": 9595
+        },
+        {
+          "date": "2026-12-29",
+          "used": 11908
         }
       ]
     }
   },
   "verification": {
-    "ranAt": "2026-12-28T11:56:08.694Z",
-    "findingsCount": 5,
+    "ranAt": "2026-12-29T11:56:39.873Z",
+    "findingsCount": 6,
     "findings": [
       {
         "type": "heartbeat_degraded",
         "severity": "warning",
         "job": "stl-dispatcher:space-ingest",
-        "lastSuccess": "2026-12-28T11:10:59.246Z",
-        "message": "stl-dispatcher:space-ingest ran but output was degraded: launches carried forward from 2026-12-27T11:10:08.447Z."
+        "lastSuccess": "2026-12-29T11:11:14.508Z",
+        "message": "stl-dispatcher:space-ingest ran but output was degraded: launches carried forward from 2026-12-28T11:10:08.429Z."
+      },
+      {
+        "type": "heartbeat_degraded",
+        "severity": "warning",
+        "job": "stl-dispatcher:earth-ingest",
+        "lastSuccess": "2026-12-29T11:15:34.601Z",
+        "message": "stl-dispatcher:earth-ingest ran but output was degraded: EONET fetch failed (degrading to empty): EONET returned 429."
       },
       {
         "type": "heartbeat_stale",
@@ -1383,21 +1394,27 @@
         "signal": true,
         "job": "insights:river-risk",
         "expected": "elevated",
-        "message": "River freight risk is ELEVATED (62/100). St. Louis 6.3 ft; barges $20.26/ton (2.13x normal). https://insights.stluker.com/#river"
+        "message": "River freight risk is ELEVATED (61/100). St. Louis 6.3 ft; barges $20.26/ton (2.13x normal). https://insights.stluker.com/#river"
       },
       {
         "type": "heartbeat_stale",
         "severity": "warning",
         "job": "space:ll2-launches-action",
         "lastSuccess": "2026-12-25T22:40:39.288Z",
-        "message": "Launch schedule in SPACE_KV is 61h old (expected < 14h). The pdluker/space \"Fetch launch schedule to KV\" GitHub Action is failing -- check its run log; a KV write HTTP 401 means its CF_API_TOKEN secret needs replacing."
+        "message": "Launch schedule in SPACE_KV is 85h old (expected < 14h). The pdluker/space \"Fetch launch schedule to KV\" GitHub Action is failing -- check its run log; a KV write HTTP 401 means its CF_API_TOKEN secret needs replacing."
       }
     ]
   },
   "autoRecommendations": [
     {
       "icon": "🟠",
-      "title": "stl-dispatcher:space-ingest ran but output was degraded: launches carried forward from 2026-12-27T11:10:08.447Z.",
+      "title": "stl-dispatcher:space-ingest ran but output was degraded: launches carried forward from 2026-12-28T11:10:08.429Z.",
+      "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_degraded).",
+      "cat": "DRIFT"
+    },
+    {
+      "icon": "🟠",
+      "title": "stl-dispatcher:earth-ingest ran but output was degraded: EONET fetch failed (degrading to empty): EONET returned 429.",
       "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_degraded).",
       "cat": "DRIFT"
     },
@@ -1415,13 +1432,13 @@
     },
     {
       "icon": "🟠",
-      "title": "River freight risk is ELEVATED (62/100). St. Louis 6.3 ft; barges $20.26/ton (2.13x normal). https://insights.stluker.com/#river",
+      "title": "River freight risk is ELEVATED (61/100). St. Louis 6.3 ft; barges $20.26/ton (2.13x normal). https://insights.stluker.com/#river",
       "detail": "Auto-detected by stl-status-sync reconciliation (signal_river_risk).",
       "cat": "SIGNAL"
     },
     {
       "icon": "🟠",
-      "title": "Launch schedule in SPACE_KV is 61h old (expected < 14h). The pdluker/space \"Fetch launch schedule to KV\" GitHub Action is failing -- check its run log; a KV write HTTP 401 means its CF_API_TOKEN secret needs replacing.",
+      "title": "Launch schedule in SPACE_KV is 85h old (expected < 14h). The pdluker/space \"Fetch launch schedule to KV\" GitHub Action is failing -- check its run log; a KV write HTTP 401 means its CF_API_TOKEN secret needs replacing.",
       "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_stale).",
       "cat": "DRIFT"
     }
