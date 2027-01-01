@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-31",
-    "version": "3.214"
+    "lastUpdated": "2027-01-01",
+    "version": "3.215"
   },
   "stats": {
     "totalSites": 30,
@@ -796,7 +796,7 @@
       "USGS HANS"
     ],
     "workers": {
-      "generatedAt": "2026-12-31T11:56:34.302Z",
+      "generatedAt": "2027-01-01T11:56:35.026Z",
       "source": "cloudflare-api",
       "scripts": {
         "ai-daily": {
@@ -1308,17 +1308,17 @@
       }
     },
     "elevenlabs": {
-      "fetchedAt": "2026-12-31T11:56:01.436Z",
+      "fetchedAt": "2027-01-01T11:56:01.075Z",
       "tier": "creator",
       "limit": 341388,
-      "used": 14808,
-      "remaining": 326580,
+      "used": 17573,
+      "remaining": 323815,
       "resetAt": "2027-01-22T00:15:38.000Z",
-      "daysLeft": 21.5,
-      "burnPerDay": 1273,
+      "daysLeft": 20.5,
+      "burnPerDay": 1639,
       "burnBasis": "last 6 days",
-      "projectedAtReset": 299197,
-      "projectedMonthly": 38185,
+      "projectedAtReset": 290200,
+      "projectedMonthly": 49160,
       "runOutAt": null,
       "history": [
         {
@@ -1360,41 +1360,24 @@
         {
           "date": "2026-12-31",
           "used": 14808
+        },
+        {
+          "date": "2027-01-01",
+          "used": 17573
         }
       ]
     }
   },
   "verification": {
-    "ranAt": "2026-12-31T11:56:34.302Z",
-    "findingsCount": 6,
+    "ranAt": "2027-01-01T11:56:35.026Z",
+    "findingsCount": 2,
     "findings": [
       {
         "type": "heartbeat_degraded",
         "severity": "warning",
-        "job": "stl-dispatcher:space-ingest",
-        "lastSuccess": "2026-12-31T11:11:49.573Z",
-        "message": "stl-dispatcher:space-ingest ran but output was degraded: no launches in the next 7 days (all launch sources failed or empty)."
-      },
-      {
-        "type": "heartbeat_degraded",
-        "severity": "warning",
         "job": "stl-dispatcher:earth-ingest",
-        "lastSuccess": "2026-12-31T11:15:46.182Z",
+        "lastSuccess": "2027-01-01T11:15:41.386Z",
         "message": "stl-dispatcher:earth-ingest ran but output was degraded: EONET fetch failed (degrading to empty): EONET returned 429."
-      },
-      {
-        "type": "heartbeat_stale",
-        "severity": "critical",
-        "job": "trackers:grid",
-        "lastSuccess": "2026-12-31T05:30:54.392Z",
-        "message": "The grid tracker's pipeline has stopped (last verified 2026-12-31T05:30:54.392Z); the page is showing old data."
-      },
-      {
-        "type": "heartbeat_degraded",
-        "severity": "warning",
-        "job": "insights:daily",
-        "expected": "grid,harvest",
-        "message": "insights' daily refresh ran but these jobs failed: grid, harvest."
       },
       {
         "type": "signal_river_risk",
@@ -1402,24 +1385,11 @@
         "signal": true,
         "job": "insights:river-risk",
         "expected": "high",
-        "message": "River freight risk is HIGH (68/100). St. Louis 3.7 ft; barges $20.26/ton (2.13x normal). https://insights.stluker.com/#river"
-      },
-      {
-        "type": "heartbeat_degraded",
-        "severity": "warning",
-        "job": "space:ll2-launches-action",
-        "lastSuccess": "2026-12-31T05:15:53.859Z",
-        "message": "Launch schedule in SPACE_KV is fresh but empty: LL2: null / SpaceX: HTTP 522."
+        "message": "River freight risk is HIGH (71/100). St. Louis 2.8 ft; barges $20.53/ton (2.01x normal). https://insights.stluker.com/#river"
       }
     ]
   },
   "autoRecommendations": [
-    {
-      "icon": "🟠",
-      "title": "stl-dispatcher:space-ingest ran but output was degraded: no launches in the next 7 days (all launch sources failed or empty).",
-      "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_degraded).",
-      "cat": "DRIFT"
-    },
     {
       "icon": "🟠",
       "title": "stl-dispatcher:earth-ingest ran but output was degraded: EONET fetch failed (degrading to empty): EONET returned 429.",
@@ -1427,28 +1397,10 @@
       "cat": "DRIFT"
     },
     {
-      "icon": "🔴",
-      "title": "The grid tracker's pipeline has stopped (last verified 2026-12-31T05:30:54.392Z); the page is showing old data.",
-      "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_stale).",
-      "cat": "CRITICAL"
-    },
-    {
       "icon": "🟠",
-      "title": "insights' daily refresh ran but these jobs failed: grid, harvest.",
-      "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_degraded).",
-      "cat": "DRIFT"
-    },
-    {
-      "icon": "🟠",
-      "title": "River freight risk is HIGH (68/100). St. Louis 3.7 ft; barges $20.26/ton (2.13x normal). https://insights.stluker.com/#river",
+      "title": "River freight risk is HIGH (71/100). St. Louis 2.8 ft; barges $20.53/ton (2.01x normal). https://insights.stluker.com/#river",
       "detail": "Auto-detected by stl-status-sync reconciliation (signal_river_risk).",
       "cat": "SIGNAL"
-    },
-    {
-      "icon": "🟠",
-      "title": "Launch schedule in SPACE_KV is fresh but empty: LL2: null / SpaceX: HTTP 522.",
-      "detail": "Auto-detected by stl-status-sync reconciliation (heartbeat_degraded).",
-      "cat": "DRIFT"
     }
   ]
 }
